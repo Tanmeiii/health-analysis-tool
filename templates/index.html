@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Health Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Health Predictor</h1>
+
+    <form action="/predict" method="post">
+
+        <input type="text" name="stress" placeholder="Stress Level" required>
+        <input type="text" name="cholesterol" placeholder="Cholesterol" required>
+        <input type="text" name="bp" placeholder="Blood Pressure" required>
+        <input type="text" name="bmi" placeholder="BMI" required>
+        <input type="text" name="age" placeholder="Age" required>
+        <input type="text" name="mental" placeholder="Mental Health Score" required>
+        <input type="text" name="water" placeholder="Water Intake" required>
+        <input type="text" name="sleep" placeholder="Sleep Hours" required>
+        <input type="text" name="heart" placeholder="Heart Rate" required>
+        <input type="text" name="glucose" placeholder="Glucose Level" required>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+</div>
+
+</body>
+</html>
